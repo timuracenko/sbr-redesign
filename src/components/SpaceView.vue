@@ -1,4 +1,8 @@
 <script setup>
+import heroImg from '../assets/hero-room.jpg'
+import coworkingImg from '../assets/room-coworking.jpg'
+import meetingImg from '../assets/room-meeting.png'
+
 defineEmits(['booking', 'newevent'])
 
 const slots = [
@@ -24,13 +28,13 @@ const rooms = [
     name: 'Коворкинг ИРНИТУ',
     timeSlots: slots,
     busy,
-    image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900&q=80',
+    image: coworkingImg,
   },
   {
     name: 'Переговорная ИРНИТУ',
     timeSlots: slots,
     busy: ['13.00 - 14.00', '14.00 - 15.00'],
-    image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=900&q=80',
+    image: meetingImg,
   },
 ]
 
@@ -57,7 +61,10 @@ const invites = [
 <template>
   <div class="space">
     <header class="space__hero">
-      <div class="space__hero-bg"></div>
+      <div
+        class="space__hero-bg"
+        :style="{ backgroundImage: 'linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.6)), url(' + heroImg + ')' }"
+      ></div>
       <div class="container space__hero-body">
         <div class="brand">
           <span class="brand__mark">
@@ -168,9 +175,7 @@ const invites = [
 .space__hero-bg {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(180deg, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.6)),
-    url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1600&q=80') center/cover;
+  background: center / cover no-repeat;
 }
 
 .space__hero-body {
