@@ -1,18 +1,17 @@
 :root {
-  --green-950: #0e3b2e;
-  --green-900: #12463a;
-  --green-800: #1a5a4a;
-  --green-700: #22705c;
-  --green-600: #2b8a6e;
-  --green-500: #37a880;
-  --green-100: #dcf0e8;
-  --green-50: #f0faf5;
-  --ink: #12241d;
-  --muted: #5b6f66;
-  --line: #e2ebe6;
+  --green: #43716b;
+  --green-dark: #004636;
+  --green-soft: #dce7e6;
+  --green-busy: #86aeaa;
+  --bg: #f2f2f2;
+  --ink: #1a1a1a;
+  --muted: #686868;
+  --placeholder: #a0a0a0;
+  --nav-dark: #151514;
   --white: #ffffff;
-  --radius: 16px;
-  --shadow: 0 12px 32px rgba(14, 59, 46, 0.14);
+  --red: #ff0000;
+  --red-soft: #ff9292;
+  --radius: 6px;
 }
 
 * {
@@ -28,7 +27,7 @@ body {
 body {
   font-family: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
   color: var(--ink);
-  background: var(--green-50);
+  background: var(--white);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -45,10 +44,12 @@ button {
   font-family: inherit;
   cursor: pointer;
   border: none;
+  background: none;
+  font-size: 14px;
 }
 
 .container {
-  width: min(1120px, 92%);
+  width: min(1440px, 94%);
   margin: 0 auto;
 }
 
@@ -57,11 +58,11 @@ button {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  font-size: 15px;
   font-weight: 600;
-  padding: 10px 22px;
-  border-radius: 999px;
-  transition: opacity 0.15s ease, transform 0.15s ease;
+  font-size: 15px;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  transition: opacity 0.15s ease, transform 0.12s ease;
 }
 
 .btn:hover {
@@ -73,22 +74,22 @@ button {
 }
 
 .btn--primary {
-  background: var(--green-500);
-  color: #fff;
-}
-
-.btn--outline {
-  background: transparent;
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.65);
-}
-
-.btn--dark {
-  background: var(--green-900);
+  background: var(--green);
   color: #fff;
 }
 
 .btn--ghost {
-  background: var(--green-100);
-  color: var(--green-900);
+  background: var(--green-soft);
+  color: var(--ink);
+}
+
+.btn--white {
+  background: #fff;
+  color: var(--ink);
+}
+
+.btn--outline {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
 }
