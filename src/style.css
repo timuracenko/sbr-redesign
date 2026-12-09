@@ -1,0 +1,95 @@
+:root {
+  --green: #43716b;
+  --green-dark: #004636;
+  --green-soft: #dce7e6;
+  --green-busy: #86aeaa;
+  --bg: #f2f2f2;
+  --ink: #1a1a1a;
+  --muted: #686868;
+  --placeholder: #a0a0a0;
+  --nav-dark: #151514;
+  --white: #ffffff;
+  --red: #ff0000;
+  --red-soft: #ff9292;
+  --radius: 6px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: var(--ink);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 14px;
+}
+
+.container {
+  width: min(1440px, 94%);
+  margin: 0 auto;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  transition: opacity 0.15s ease, transform 0.12s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn--primary {
+  background: var(--green);
+  color: #fff;
+}
+
+.btn--ghost {
+  background: var(--green-soft);
+  color: var(--ink);
+}
+
+.btn--white {
+  background: #fff;
+  color: var(--ink);
+}
+
+.btn--outline {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
